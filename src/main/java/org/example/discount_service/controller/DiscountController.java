@@ -6,11 +6,11 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 /**
- * REST controller that handles incoming HTTP requests for discount calculation.
+ * REST controller to expose discount calculation endpoint.
+ *
  * WHY:
- * - Keeps the API endpoint separate from business logic (separation of concerns).
- * - Uses @RestController to automatically serialize return values as JSON.
- * - Delegates the discount calculation to DiscountService.
+ * - Handles HTTP requests and delegates discount logic to the service layer.
+ * - Keeps controller logic thin (only request/response mapping).
  */
 @RestController
 @RequestMapping("/discounts")
